@@ -1,0 +1,101 @@
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 245px;
+  height: 100vh;
+
+  background: var(--bg-primary);
+  border-right: 1px solid var(--border-color);
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 24px 12px;   /* ✅ MAIN FIX */
+  box-sizing: border-box;
+}
+
+/* Logo */
+.sidebar-logo {
+  padding: 16px 12px 24px;
+  cursor: pointer;
+}
+
+.sidebar-logo-text {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+/* Navigation */
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;             /* ✅ SPACE BETWEEN ITEMS */
+  flex: 1;
+}
+
+/* Sidebar Item */
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;            /* ✅ ICON ↔ TEXT SPACE */
+
+  padding: 12px 12px;
+  border-radius: 8px;
+
+  background: transparent;
+  border: none;
+  color: var(--text-primary);
+
+  font-size: 16px;
+  font-weight: 500;
+
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.sidebar-item svg {
+  flex-shrink: 0;
+}
+
+/* Hover */
+.sidebar-item:hover {
+  background: var(--bg-secondary);
+}
+
+/* Active */
+.sidebar-item.active {
+  background: var(--bg-secondary);
+  font-weight: 600;
+}
+
+/* Theme Toggle */
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  padding: 12px;
+  margin-top: auto;     /* ✅ PUSH TO BOTTOM */
+
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+
+  color: var(--text-primary);
+  font-size: 15px;
+  font-weight: 500;
+
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.theme-toggle:hover {
+  background: var(--bg-secondary);
+}
+
+.theme-toggle svg {
+  width: 22px;
+  height: 22px;
+}
